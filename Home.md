@@ -7,4 +7,5 @@
 
 | 이름 | Github |
 | :--: | :--: |
-| 박종환 | <a href="https://github.com/parkjonghwan22"><img src="https://img.shields.io/badge/parkjonghwan22-8f00ff?style=for-the-badge&logo=github"/></a>
+| 박종환 | <a href="https://github.com/parkjonghwan22"><img src="https://img.shields.io/badge/parkjonghwan22-8f00ff?style=for-the-badge&logo=github"/></a> |
+| 황상범 | <a href="https://github.com/sangbeomhwang"><img src="https://img.shields.io/badge/sangbeomhwang-9a62e6?style=for-the-badge&logo=github"/></a> |
